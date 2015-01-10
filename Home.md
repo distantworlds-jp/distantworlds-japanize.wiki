@@ -13,48 +13,48 @@ Please note this wiki is a heavy work-in-progress, so many sections are still bl
 
 ## General Game Information
 
-- Game Features - what DW Legends has to offer 
-- How to get Distant Worlds... - where you can get the game 
-- Reviews - list of reviews from all over the internet
+- [[Game Features]] - what DW Legends has to offer 
+- [[How to get Distant Worlds...]] - where you can get the game 
+- [[Reviews]] - list of reviews from all over the internet
 
 ## For New Cadets
 
-- Settings - regular and advanced game settings 
-- Game Interface - how to navigate through the game and all screens explained 
-- Game Tutorial - picture by picture 
-- External Tutorials - external text/video tutorials and After Action Reports
+- [[Settings]] - regular and advanced game settings 
+- [[Game Interface]] - how to navigate through the game and all screens explained 
+- [[Game Tutorial]] - picture by picture 
+- [[External Tutorials]] - external text/video tutorials and After Action Reports
 
 ## Detailed Game Mechanics
 
 ## Setting up
 
-- Starting a new game - how to start and what to set up
-- Victory Conditions - achievements in your game 
-- Races - details on the races 
+- [[Starting a new game]] - how to start and what to set up
+- [[Victory Conditions]] - achievements in your game 
+- [[Races]] - details on the races 
 
 ## Resource management
 
-- Planets - overview of planets and other stellar bodies of interest
-- Resources - What you are mining/trading and why 
+- [[Planets]] - overview of planets and other stellar bodies of interest
+- [[Resources]] - What you are mining/trading and why 
 
 ## Technology management
 
-- Research and Technology - technological advancements
-- Ships and Bases - types of ships and bases plus how to design them 
+- [[Research and Technology]] - technological advancements
+- [[Ships and Bases]] - types of ships and bases plus how to design them 
 
 ## Expansion management
 
-- Exploration - discovering the space beyond your solar system
-- Colonies - colonization and new settlements 
-- Economy - money in, money out 
+- [[Exploration]] - discovering the space beyond your solar system
+- [[Colonies]] - colonization and new settlements 
+- [[Economy]] - money in, money out 
 
 ## Communication management
 
-- Government - rulers and parliaments
-- Diplomacy - peaceful and war-time negotiations 
-- Combat - when Diplomacy fails (or is not an option) 
-- Espionage - The clandestine gray zone between diplomacy and war
-- Galactopedia - a facsimile of the in-game encyclopedia
+- [[Government]] - rulers and parliaments
+- [[Diplomacy]] - peaceful and war-time negotiations 
+- [[Combat]] - when Diplomacy fails (or is not an option) 
+- [[Espionage]] - The clandestine gray zone between diplomacy and war
+- [[Galactopedia]] - a facsimile of the in-game encyclopedia
 
 # イントロダクション
 
